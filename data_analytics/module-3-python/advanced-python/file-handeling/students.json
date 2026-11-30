@@ -1,0 +1,16 @@
+{
+    "id": 101,
+    "name": "brijesh",
+    "age": 35,
+    "salary": 115000,
+    "departments": "IT",
+    "skills": [
+        "SQL",
+        "PYTHON",
+        "MernStack",
+        "Fullstack",
+        "Data science",
+        "Data analytics",
+        "Power BI"
+    ]
+}
