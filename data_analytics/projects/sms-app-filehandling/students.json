@@ -1,0 +1,34 @@
+[
+    {
+        "id": "1001",
+        "name": "brijesh",
+        "age": "35",
+        "gender": "male",
+        "course": "IT",
+        "grade": "A"
+    },
+    {
+        "id": "1002",
+        "name": "faiz",
+        "age": "22",
+        "gender": "male",
+        "course": "IT",
+        "grade": "B"
+    },
+    {
+        "id": "1003",
+        "name": "Jay",
+        "age": "23",
+        "gender": "male",
+        "course": "DS",
+        "grade": "A"
+    },
+    {
+        "id": "1004",
+        "name": "khushali",
+        "age": "22",
+        "gender": "female",
+        "course": "DS",
+        "grade": "B"
+    }
+]
