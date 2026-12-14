@@ -20,4 +20,4 @@
 2. dictionary : provides mutable elements
 3. list : provides mutable elements
 4. tuple : provides immutable elements
-5. set : provides immutable elements with unique index
+5. set : provides mutable elements with unique index

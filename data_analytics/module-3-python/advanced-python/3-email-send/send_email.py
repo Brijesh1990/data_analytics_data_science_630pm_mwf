@@ -10,7 +10,7 @@ sender_email='brijeshpandey.tops@gmail.com'
 # reciever details
 reciever_email='bkpandey.pandey@gmail.com'
 # set app password 
-apppassword="enter your gmail app password"
+apppassword=""
 # create a email services to send email 
 message=MIMEMultipart()
 message["From"]=sender_email
@@ -36,7 +36,7 @@ body=(
 # attach email body
 message.attach(MIMEText(body, "plain"))
 # attach an image
-file_path='brijesh.jpg'
+file_path='SQl.pdf'
 # used an exception handling 
 
 try:
