@@ -9,8 +9,31 @@ total_sales=df["Sales"].sum()
 # calculate dataframes 
 df1=pd.DataFrame(df)
 st.title("Weekly sales Report App 📃🚀📃")
-st.write("100% best acurate Result")
+st.write("100% best accurate Result")
 st.success("✔ Report Generated In Dashboard Successfully!!!")
+# create a KPI Card 
+col1, col2, col3, col4=st.columns(4)
+with col1:
+    st.metric(
+        label="Total Sales ₹",
+        value=f"{total_sales}"
+    )
+with col2:
+    st.metric(
+        label="Max Sales ₹",
+        value=f"{df["Sales"].max()}"
+    )
+with col3:
+    st.metric(
+        label="Average Sales ₹",
+        value=f"{df["Sales"].mean()}"
+    )
+with col4:
+    st.metric(
+        label="Total Products",
+        value=f"{df["Product"].count()}"
+    )
+
 st.header("Weekly sales App 👉🏿")
 st.metric(
     label="₹ Total Weekly Revenue",
