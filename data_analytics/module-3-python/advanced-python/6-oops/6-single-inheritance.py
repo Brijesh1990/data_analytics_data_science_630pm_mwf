@@ -12,7 +12,6 @@
 # 3- multiple inheritance 
 
 
-
 # examples of single inheritance 
 
 class Car:
